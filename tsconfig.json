@@ -1,0 +1,13 @@
+{
+    "compilerOptions": {
+        "target": "es2020",
+        "module": "esnext",
+        "moduleResolution": "bundler",
+        "paths": {
+            "$lib/*": ["./src/lib/*"]
+        },
+        "rootDir": ".",
+        "baseUrl": "."
+    },
+    "include": ["src/**/*"]
+}

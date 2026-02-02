@@ -1,5 +1,7 @@
+import adapter from '@sveltejs/adapter-auto';
+
 export default {
-    compilerOptions: {
-        css: 'injected'
+    kit: {
+        adapter: adapter()
     }
-}
+};
